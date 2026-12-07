@@ -1,6 +1,6 @@
 name: 'NormaHub AI Code Review'
-description: 'Production-grade GitHub Action for automated Pull Request code reviews powered by NormaHub AI models (DeepSeek, Claude).'
-author: 'NormaHub Team'
+description: 'Automated Pull Request code review GitHub Action using Norma AI models (DeepSeek, Claude).'
+author: 'Norma Team'
 branding:
   icon: 'check-circle'
   color: 'purple'
